@@ -1,6 +1,8 @@
 # SNACBox
 Simple Network Access Control Box (SNACBox) is a home gateway that provides child-safe internet access, protects devices, and restricts access based on the user's devices. SNACBox aims to help parents and guardians create a child-safe internet experience.
 
+Check out my website [Web Rated](https://www.web-rated.ie) for more information.
+
 ![Device Access](screenshots/SNACBox-DeviceAccess-ScreenShot.png)
 
 ![ADGuardHome Dashboard](screenshots/SNACBox-ADGuardHome-ScreenShot.png)
