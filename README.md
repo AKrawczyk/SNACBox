@@ -100,6 +100,7 @@ Test the network first:
 ```bash
 nslookup downloads.openwrt.org
 apk update
+apk add wget-ssl ca-bundle ca-certificates
 ```
 
 Download the package:
